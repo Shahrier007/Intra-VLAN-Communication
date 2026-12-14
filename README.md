@@ -24,5 +24,6 @@ Successfully tested connectivity between devices belonging to the same VLAN.
 - [Trunk Verification](Screenshots/03-Trunk-Verification.png)
 - [Router Subinterface Verification](Screenshots/04-Router-Subinterfaces.png)
 - [Inter-VLAN Communication](Screenshots/05-Inter-VLAN-Communication.png)
+
 **Tools:** Cisco Packet Tracer
 
