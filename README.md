@@ -12,15 +12,17 @@ This project demonstrates Intra-VLAN communication using Cisco Packet Tracer.
 ## Verification
 Successfully tested connectivity between devices belonging to the same VLAN.
 
-## ## Project Files
+## Project Files
 
-- [Packet Tracer Project (.pkt)](Packet-Tracer/Intra-VLAN-Communication.pkt)
-- [Project Report (.pdf)](Documentation/Intra-VLAN-Project-Report.pdf)
+- [Packet Tracer Project (.pkt)](Packet-Tracer/INTER-VLAN%20ROUTING%20USING%20ROUTER-ON-A-STICK.pkt)
+- [Project Report (.pdf)](Documentation/Inter-VLAN-Project-Report.pdf)
+
+## Screenshots
+
 - [Network Topology](Screenshots/01-Network-Topology.png)
 - [VLAN Verification](Screenshots/02-VLAN-Verification.png)
 - [Trunk Verification](Screenshots/03-Trunk-Verification.png)
-- [Same-VLAN Communication](Screenshots/04-Same-VLAN-Communication.png)
-- [Different-VLAN Communication](Screenshots/05-Different-VLAN-Communication.png)
-
+- [Router Subinterface Verification](Screenshots/04-Router-Subinterfaces.png)
+- [Inter-VLAN Communication](Screenshots/05-Inter-VLAN-Communication.png)
 **Tools:** Cisco Packet Tracer
 
